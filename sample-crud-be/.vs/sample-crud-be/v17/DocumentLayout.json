@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|d:\\study\\practice\\reactjs\\simple_crud_react_asp\\sample-crud-be\\sample-crud-be\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|solutionrelative:sample-crud-be\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|d:\\study\\practice\\reactjs\\simple_crud_react_asp\\sample-crud-be\\sample-crud-be\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|solutionrelative:sample-crud-be\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|d:\\study\\practice\\reactjs\\simple_crud_react_asp\\sample-crud-be\\sample-crud-be\\migrations\\20251122064426_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|solutionrelative:sample-crud-be\\migrations\\20251122064426_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|d:\\study\\practice\\reactjs\\simple_crud_react_asp\\sample-crud-be\\sample-crud-be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|solutionrelative:sample-crud-be\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|d:\\study\\practice\\reactjs\\simple_crud_react_asp\\sample-crud-be\\sample-crud-be\\models\\employeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|solutionrelative:sample-crud-be\\models\\employeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|d:\\study\\practice\\reactjs\\simple_crud_react_asp\\sample-crud-be\\sample-crud-be\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFEE8AEB-7D68-4FFE-B538-FFC5F2324A95}|sample-crud-be\\sample-crud-be.csproj|solutionrelative:sample-crud-be\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 339,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "sample-crud-be\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "sample-crud-be\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAEsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:02:49.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251122064426_initial.cs",
+              "DocumentMoniker": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Migrations\\20251122064426_initial.cs",
+              "RelativeDocumentMoniker": "sample-crud-be\\Migrations\\20251122064426_initial.cs",
+              "ToolTip": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Migrations\\20251122064426_initial.cs",
+              "RelativeToolTip": "sample-crud-be\\Migrations\\20251122064426_initial.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:44:26.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Program.cs",
+              "RelativeDocumentMoniker": "sample-crud-be\\Program.cs",
+              "ToolTip": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Program.cs",
+              "RelativeToolTip": "sample-crud-be\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:36:57.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\appsettings.json",
+              "RelativeDocumentMoniker": "sample-crud-be\\appsettings.json",
+              "ToolTip": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\appsettings.json",
+              "RelativeToolTip": "sample-crud-be\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T05:16:51.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeContext.cs",
+              "DocumentMoniker": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Models\\EmployeeContext.cs",
+              "RelativeDocumentMoniker": "sample-crud-be\\Models\\EmployeeContext.cs",
+              "ToolTip": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Models\\EmployeeContext.cs",
+              "RelativeToolTip": "sample-crud-be\\Models\\EmployeeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:13:48.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "sample-crud-be\\Models\\Employee.cs",
+              "ToolTip": "D:\\Study\\Practice\\ReactJS\\Simple_CRUD_REACT_ASP\\sample-crud-be\\sample-crud-be\\Models\\Employee.cs",
+              "RelativeToolTip": "sample-crud-be\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:04:20.168Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
